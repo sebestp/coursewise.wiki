@@ -92,16 +92,6 @@ Scrum 框架的核心流转如下：
 
 **产品 Backlog**（Product Backlog，由产品所有者按优先级排序）→ 经**迭代计划会议** → 形成**迭代 Backlog**（Sprint Backlog，团队承诺完成的待办任务）→ 团队在 **1–4 周的 Sprint** 内开发，期间**每日站会**（Daily Scrum，24 小时为周期）同步进展 → 交付**潜在可发布的增量产品**（Potentially Shippable Product Increment）。
 
-![Scrum 框架](images/slide-09-06.png)
-
-![Scrum 框架](images/slide-09-07.png)
-
-![Scrum 框架](images/slide-09-08.png)
-
-![Scrum 框架](images/slide-09-09.png)
-
-![Scrum 框架](images/slide-09-10.png)
-
 ![Scrum Framework In Detail](images/slide-10-11.jpg)
 
 ![Scrum 框架流程图](images/scrum-framework.png)
@@ -136,11 +126,7 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 
 迭代周期的长短，取决于「你能保障多长时间内需求变化不影响到产品开发」——能稳定保障多久，迭代就可以设多长。
 
-![确保迭代周期稳定](images/slide-12-14.wmf)
-
-![确保迭代周期稳定](images/slide-09-07.png)
-
-![确保迭代周期稳定](images/slide-09-09.png)
+![确保迭代周期稳定](images/sprint-stability.png)
 
 **顺序 vs. 重叠开发过程**：传统瀑布模型是「一段时间集中完成一个过程」（需求 → 设计 → 代码 → 测试，逐段推进）；而 Scrum 并非如此，它是「将所有过程中必须的每一部分集中在同一段时间内完成」——即重叠开发。
 
@@ -210,8 +196,6 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 ## 迭代计划
 
 迭代计划会议把产品 Backlog 转化为可执行的迭代计划。其输入是**产品 Backlog、商业机会、技术、团队能力**，输出是**迭代目标、迭代 Backlog、迭代计划管理**。
-
-![迭代计划](images/slide-09-07.png)
 
 具体步骤：
 
@@ -372,8 +356,6 @@ Scrum 的产出物较少，主要包括：
 ### 燃尽图
 
 **迭代耗散图 / 燃尽图（Burndown Chart）** 以折线展示「剩余工作量」随时间下降的趋势，纵轴为小时数，横轴为时间（周一至周五）。
-
-![迭代耗散图](images/slide-09-07.png)
 
 四种典型情形：
 

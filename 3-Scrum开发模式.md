@@ -30,8 +30,6 @@
 
 **Scrum** 一词源自英式橄榄球中的「并列争球」动作，喻指团队紧密协作、合力向目标推进。
 
-![并列争球](images/slide-02-01.png)
-
 Scrum 是一种**敏捷、轻量级**的开发过程框架，用于管理和控制软件（或一般产品）的开发。它的核心特征：
 
 - 采用**迭代与增量**的实践模式，把项目拆成若干短周期，每个周期交付可用的增量；
@@ -68,8 +66,6 @@ Scrum 遵循**敏捷宣言**（Agile Manifesto，www.agilemanifesto.org）的四
 | 客户合作 | 合同谈判 |
 | 响应变化 | 遵循计划 |
 
-![敏捷宣言四价值观](images/agile-manifesto.png)
-
 ## 适用场景：项目复杂度
 
 依据 Ralph Stacey 的复杂度模型（Strategic Management and Organizational Dynamics），项目可沿「需求一致性」与「技术难度（相对团队能力）」两个维度划分：
@@ -89,10 +85,6 @@ Scrum 框架的核心流转如下：
 
 **产品 Backlog**（Product Backlog，由产品所有者按优先级排序）→ 经**迭代计划会议** → 形成**迭代 Backlog**（Sprint Backlog，团队承诺完成的待办任务）→ 团队在 **1–4 周的 Sprint** 内开发，期间**每日站会**（Daily Scrum，24 小时为周期）同步进展 → 交付**潜在可发布的增量产品**（Potentially Shippable Product Increment）。
 
-![Scrum Framework In Detail](images/slide-10-11.jpg)
-
-![Scrum 框架流程图](images/scrum-framework.png)
-
 ![Scrum 框架（中文版）](images/scrum-framework-cn.png)
 
 更完整的框架（对应上图）包含以下环节：
@@ -111,8 +103,6 @@ Scrum 由三大支柱构成：
 | **仪式** | 迭代计划、迭代验收、迭代回顾、每日 Scrum 会议 |
 | **产出** | 产品 Backlog、迭代 Backlog、燃尽曲线图 |
 
-![Scrum 三大支柱](images/scrum-pillars.png)
-
 ## Sprint 冲刺
 
 Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可与极限编程（XP）的迭代周期类比。典型迭代周期为 **2–4 周**，最长不超过一个自然月。固定的周期为项目带来稳定的节奏感；产品的设计、开发、测试全部在一个迭代内完成。
@@ -121,13 +111,9 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 
 迭代周期的长短，取决于「你能保障多长时间内需求变化不影响到产品开发」——能稳定保障多久，迭代就可以设多长。
 
-![确保迭代周期稳定](images/sprint-stability.png)
-
 **顺序 vs. 重叠开发过程**：传统瀑布模型是「一段时间集中完成一个过程」（需求 → 设计 → 代码 → 测试，逐段推进）；而 Scrum 并非如此，它是「将所有过程中必须的每一部分集中在同一段时间内完成」——即重叠开发。
 
 > 资源来自："The New New Product Development Game" by Takeuchi and Nonaka. Harvard Business Review, January 1986.
-
-![顺序 vs 重叠开发](images/sequential-vs-overlap.png)
 
 ## 三个角色
 
@@ -186,10 +172,6 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 - 迭代 Backlog 的确定是**团队协作**的结果，而非 ScrumMaster 单独决定；
 - 概要设计需在此前讨论清楚。
 
-![迭代计划流程](images/sprint-planning-flow.png)
-
-![迭代计划](images/sprint-planning-notes.png)
-
 ## 每日站会
 
 **每日 Scrum 会议（Daily Scrum / 站会）** 的属性：
@@ -212,8 +194,6 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 
 对 ScrumMaster 而言，这三个问答**不是工作进度报告**，而是团队成员彼此之间的**承诺**。
 
-![每日站会三个问题](images/daily-scrum-questions.png)
-
 ## 迭代验收
 
 迭代验收（Sprint Review）是团队演示所完成迭代工作的环节：
@@ -232,8 +212,6 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 - 整个团队都需参加（ScrumMaster、产品所有者、团队，可能还包括客户）。
 
 「启动 / 停止 / 继续」（Start / Stop / Continue）是诸多迭代回顾活动中的一种参考：整个团队聚集一起，讨论「开始做 / 停止做 / 继续做」三类事项。
-
-![启动/停止/继续](images/start-stop-continue.png)
 
 ## Scrum 的产出物
 
@@ -278,8 +256,6 @@ Scrum 的产出物较少，主要包括：
 - 生命科学领域：构建用于人口遗传学研究的数据库应用，可运行于 Oracle 和 SQL Server 环境；
 - 金融服务领域：提供比 ABC 更实时的数据流量，以支持更多技术指标。
 
-![迭代目标示例](images/sprint-goal-example.png)
-
 ### Backlog 的 6 要素
 
 | 要素 | 说明 |
@@ -290,8 +266,6 @@ Scrum 的产出物较少，主要包括：
 | **Initial estimate** | 团队对该故事的初始工作量估算（单位：人天） |
 | **How to demo** | 大致描述该故事应如何演示，测试规范形如「先这样做 → 然后那样做 → 最后得到」 |
 | **Notes** | 相关信息、解释说明及对其他资料的引用，保持简短 |
-
-![Backlog 要素](images/slide-44-35.png)
 
 ### Backlog 的额外属性
 
@@ -352,8 +326,6 @@ Scrum 的产出物较少，主要包括：
 
 ## Scrum 与其他模型对比
 
-![Scrum vs Other Models](images/slide-52-43.png)
-
 | 对比维度 | 瀑布模型 | 螺旋模型 | 迭代模型 | Scrum |
 |---|---|---|---|---|
 | 定义过程 | 要求明确的定义过程 | 要求明确的定义过程 | 要求明确的定义过程 | 仅在规划与收尾阶段要求 |
@@ -371,8 +343,6 @@ Scrum 的产出物较少，主要包括：
 
 ![禅道流程](images/slide-47-37.jpg)
 
-![禅道 PMS 流程](images/zentao-flow.png)
-
 **创建产品**：
 
 - 管理需求（需求流程：草稿 → 激活 → 变更 → 关闭）；
@@ -388,8 +358,6 @@ Scrum 的产出物较少，主要包括：
 - 申请测试。
 
 **需求的状态流转**：新需求 → 评审 → 草稿 → 激活 → 关闭；需求变更时需重新评审。
-
-![需求状态](images/slide-50-42.jpg)
 
 **需求的研发阶段**：等待 → 已计划 → 已立项 → 开发中 → 开发完毕 → 测试中 → 测试完毕 → 已验收 → 已发布。
 

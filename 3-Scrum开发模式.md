@@ -71,6 +71,8 @@ Scrum 遵循**敏捷宣言**（Agile Manifesto，www.agilemanifesto.org）的四
 | 客户合作 | 合同谈判 |
 | 响应变化 | 遵循计划 |
 
+![敏捷宣言四价值观](images/agile-manifesto.png)
+
 ## 适用场景：项目复杂度
 
 依据 Ralph Stacey 的复杂度模型（Strategic Management and Organizational Dynamics），项目可沿「需求一致性」与「技术难度（相对团队能力）」两个维度划分：
@@ -81,6 +83,8 @@ Scrum 遵循**敏捷宣言**（Agile Manifesto，www.agilemanifesto.org）的四
 - **混乱**：需求与技术均高度不确定。
 
 Scrum 的价值正在于：面对「复杂」项目时，通过迭代增量、持续反馈来应对不确定性，而非依赖一次性完整规划。
+
+![Stacey 复杂度矩阵](images/stacey-matrix.png)
 
 ## Scrum 框架总览
 
@@ -100,6 +104,10 @@ Scrum 框架的核心流转如下：
 
 ![Scrum Framework In Detail](images/slide-10-11.jpg)
 
+![Scrum 框架流程图](images/scrum-framework.png)
+
+![Scrum 框架（中文版）](images/scrum-framework-cn.png)
+
 更完整的框架（对应上图）包含以下环节：
 
 - **Product Owner（产品所有者）** 收集来自高层、团队、干系人、客户、用户的输入，维护并排序产品 Backlog；
@@ -115,6 +123,8 @@ Scrum 由三大支柱构成：
 | **职能** | 产品所有者、ScrumMaster、团队 |
 | **仪式** | 迭代计划、迭代验收、迭代回顾、每日 Scrum 会议 |
 | **产出** | 产品 Backlog、迭代 Backlog、燃尽曲线图 |
+
+![Scrum 三大支柱](images/scrum-pillars.png)
 
 ## Sprint 冲刺
 
@@ -137,6 +147,8 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 ![顺序 vs 重叠开发](images/slide-13-15.wmf)
 
 > 资源来自："The New New Product Development Game" by Takeuchi and Nonaka. Harvard Business Review, January 1986.
+
+![顺序 vs 重叠开发](images/sequential-vs-overlap.png)
 
 ## 三个角色
 
@@ -213,6 +225,10 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 - 迭代 Backlog 的确定是**团队协作**的结果，而非 ScrumMaster 单独决定；
 - 概要设计需在此前讨论清楚。
 
+![迭代计划流程](images/sprint-planning-flow.png)
+
+![迭代计划](images/sprint-planning-notes.png)
+
 ## 每日站会
 
 ![每日站会](images/slide-23-26.wmf)
@@ -239,6 +255,8 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 
 对 ScrumMaster 而言，这三个问答**不是工作进度报告**，而是团队成员彼此之间的**承诺**。
 
+![每日站会三个问题](images/daily-scrum-questions.png)
+
 ## 迭代验收
 
 迭代验收（Sprint Review）是团队演示所完成迭代工作的环节：
@@ -262,6 +280,8 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 ![启动/停止/继续](images/slide-27-30.png)
 
 「启动 / 停止 / 继续」（Start / Stop / Continue）是诸多迭代回顾活动中的一种参考：整个团队聚集一起，讨论「开始做 / 停止做 / 继续做」三类事项。
+
+![启动/停止/继续](images/start-stop-continue.png)
 
 ## Scrum 的产出物
 
@@ -289,6 +309,8 @@ Scrum 的产出物较少，主要包括：
 
 ![产品 Backlog](images/slide-30-32.png)
 
+![产品 Backlog 示意](images/product-backlog.png)
+
 **产品 Backlog 样例：**
 
 | Backlog 列表 | 估计量 |
@@ -307,6 +329,8 @@ Scrum 的产出物较少，主要包括：
 
 - 生命科学领域：构建用于人口遗传学研究的数据库应用，可运行于 Oracle 和 SQL Server 环境；
 - 金融服务领域：提供比 ABC 更实时的数据流量，以支持更多技术指标。
+
+![迭代目标示例](images/sprint-goal-example.png)
 
 ### Backlog 的 6 要素
 
@@ -341,7 +365,9 @@ Scrum 的产出物较少，主要包括：
 - 若对将要面对的困难不清楚，最好先定义一个工作量较大的工作项目，以后适时拆分成若干工作量较小的部分；
 - 持续更新每个项目的剩余工作量。
 
-**迭代 Backlog 样例**：把迭代任务（如编写用户界面、编写中间层、测试中间层、编写在线帮助、编写 Foo 类、增加错误日志记录等）按天（周一至周五）列出，逐日记录各任务的剩余/消耗小时数。（原课件为原生表格，行列数字对应关系在文本提取后丢失，请对照原 PPT 第 34 页查看精确数据。）
+**迭代 Backlog 样例**：把迭代任务（如编写用户界面、编写中间层、测试中间层、编写在线帮助、编写 Foo 类、增加错误日志记录等）按天（周一至周五）列出，逐日记录各任务的剩余/消耗小时数。
+
+![迭代 Backlog 样例](images/sprint-backlog-sample.png)
 
 ### 燃尽图
 
@@ -357,6 +383,8 @@ Scrum 的产出物较少，主要包括：
 | 例 2 | 工作在跟进和实施，但太慢（曲线高于理想线） |
 | 例 3 | 工作在跟进和实施，但太快（曲线低于理想线，可能范围蔓延） |
 | 例 4 | 工作在跟进和实施，正常（曲线贴近理想线） |
+
+![燃尽图](images/burndown-chart.png)
 
 ## 用户故事
 
@@ -398,6 +426,8 @@ Scrum 的产出物较少，主要包括：
 本课程的 Scrum 实践使用禅道（ZenTao PMS）平台：访问地址 **http://zjgsu.5upm.com**。
 
 ![禅道流程](images/slide-47-37.jpg)
+
+![禅道 PMS 流程](images/zentao-flow.png)
 
 **创建产品**：
 

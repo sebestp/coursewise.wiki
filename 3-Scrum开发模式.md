@@ -51,9 +51,6 @@ Scrum 由 **Jeff Sutherland** 与 **Ken Schwaber** 等人提出并推广：
 - **Ken Schwaber**：在 ADM 公司实践 Scrum，1996 年与 Sutherland 在 OOPSLA 会议上共同发表 Scrum；
 - **Mike Beedle**：在 PLOPD4 中整理提出 Scrum 模式；
 - **Ken Schwaber 与 Mike Cohn**：2002 年共同创立 Scrum Alliance（最初隶属于 Agile Alliance）。
-
-![Scrum 起源](images/slide-04-03.wmf)
-![Scrum 起源](images/slide-04-04.wmf)
 ![Scrum 起源](images/slide-04-05.png)
 
 ## Scrum 的广泛采用
@@ -120,8 +117,6 @@ Scrum 由三大支柱构成：
 
 Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可与极限编程（XP）的迭代周期类比。典型迭代周期为 **2–4 周**，最长不超过一个自然月。固定的周期为项目带来稳定的节奏感；产品的设计、开发、测试全部在一个迭代内完成。
 
-![Sprints](images/slide-11-12.jpg)
-
 ![Sprints](images/slide-11-13.png)
 
 迭代周期的长短，取决于「你能保障多长时间内需求变化不影响到产品开发」——能稳定保障多久，迭代就可以设多长。
@@ -129,8 +124,6 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 ![确保迭代周期稳定](images/sprint-stability.png)
 
 **顺序 vs. 重叠开发过程**：传统瀑布模型是「一段时间集中完成一个过程」（需求 → 设计 → 代码 → 测试，逐段推进）；而 Scrum 并非如此，它是「将所有过程中必须的每一部分集中在同一段时间内完成」——即重叠开发。
-
-![顺序 vs 重叠开发](images/slide-13-15.wmf)
 
 > 资源来自："The New New Product Development Game" by Takeuchi and Nonaka. Harvard Business Review, January 1986.
 
@@ -147,8 +140,6 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 - 合理调整产品功能与迭代顺序；
 - 认同或拒绝迭代的交付。
 
-![产品所有者](images/slide-15-16.png)
-
 ### ScrumMaster
 
 - 对项目直接管理，可视为项目经理或团队领导；
@@ -158,16 +149,7 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 - 促进团队紧密合作，使成员具备多方面职能的工作能力；
 - 保护团队免受外来无端影响。
 
-![ScrumMaster](images/slide-16-17.png)
-
 ### 团队
-
-![团队](images/slide-17-18.png)
-![团队](images/slide-17-19.png)
-![团队](images/slide-17-20.png)
-![团队](images/slide-17-21.png)
-![团队](images/slide-17-22.png)
-
 - 经典团队规模为 **5–9 人**；
 - 团队成员都是多面手（程序员、测试员、用户体验设计等）；
 - 成员全职投入（特殊职能可例外，如数据库管理员）；
@@ -183,12 +165,7 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 
 > 寓言：一天，一头猪和一只鸡在路上散步。鸡对猪说：「嗨，我们合伙开一家餐馆怎么样？」猪回头看了看鸡说：「好主意，那你准备给餐馆起什么名字呢？」鸡想了想说：「叫『火腿和鸡蛋』怎么样？」「那可不行」，猪说：「我把自己全搭进去了，而你只是参与而已。」
 
-![猪与鸡](images/slide-18-23.wmf)
-![猪与鸡](images/slide-18-24.wmf)
-
 ### 核心参与 vs. 边缘参与
-
-![核心 vs 边缘参与](images/slide-19-25.jpg)
 
 - **核心参与**：团队中的核心成员，即产品负责人、ScrumMaster 和开发团队；
 - **边缘参与**：不是 Scrum 的一部分，但必须被考虑到的角色——用户、客户、供应商、经理等。
@@ -215,8 +192,6 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 
 ## 每日站会
 
-![每日站会](images/slide-23-26.wmf)
-
 **每日 Scrum 会议（Daily Scrum / 站会）** 的属性：
 
 - 每天召开；
@@ -230,8 +205,6 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 - 避免无关讨论。
 
 会上每位团队成员依次回答**三个问题**：
-
-![三个问题](images/slide-24-27.png)
 
 1. 昨天我做了什么？
 2. 今天我打算做什么？
@@ -250,9 +223,6 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 - 整个团队都需参加；
 - 邀请所有关注产品的人参加。
 
-![迭代验收](images/slide-25-28.wmf)
-![迭代验收](images/slide-25-29.wmf)
-
 ## 迭代回顾
 
 迭代回顾（Sprint Retrospective）用于周期性总结工作中的经验与教训：
@@ -260,8 +230,6 @@ Scrum 的项目周期由一组迭代周期 **Sprint（冲刺）** 组成，可�
 - 一般 15–30 分钟；
 - 在每个迭代结束时进行；
 - 整个团队都需参加（ScrumMaster、产品所有者、团队，可能还包括客户）。
-
-![启动/停止/继续](images/slide-27-30.png)
 
 「启动 / 停止 / 继续」（Start / Stop / Continue）是诸多迭代回顾活动中的一种参考：整个团队聚集一起，讨论「开始做 / 停止做 / 继续做」三类事项。
 
@@ -288,10 +256,6 @@ Scrum 的产出物较少，主要包括：
 - 用客户的术语描述。
 
 产品所有者负责对这个列表做优先级排序，且每个迭代开始前，排序都需再度修正。
-
-![产品 Backlog](images/slide-30-31.jpg)
-
-![产品 Backlog](images/slide-30-32.png)
 
 ![产品 Backlog 示意](images/product-backlog.png)
 
@@ -369,8 +333,6 @@ Scrum 的产出物较少，主要包括：
 ![燃尽图](images/burndown-chart.png)
 
 ## 用户故事
-
-![用户故事](images/slide-46-36.png)
 
 用户故事（User Story）的模板：
 

@@ -67,23 +67,23 @@ Scrum 的价值正在于：面对「复杂」项目时（如图 4 所示），�
 
 ## Scrum 框架总览
 
-Scrum 框架的核心流转如下（如图 5~图 7 所示）：
+Scrum 框架的核心流转如下（如图 5~图 6 所示）：
 
 **产品 Backlog**（Product Backlog，由产品所有者按优先级排序）→ 经**迭代计划会议** → 形成**迭代 Backlog**（Sprint Backlog，团队承诺完成的待办任务）→ 团队在 **1–4 周的 Sprint** 内开发，期间**每日站会**（Daily Scrum，24 小时为周期）同步进展 → 交付**潜在可发布的增量产品**（Potentially Shippable Product Increment）。
 
-![Scrum Framework In Detail](images/slide-10-11.jpg)
-
-**图 5：Scrum 框架详图**
-
 ![Scrum 框架流程图](images/scrum-framework.png)
 
-**图 6：Scrum 框架流转**
+**图 5：Scrum 框架流转**
 
 ![Scrum 框架（中文版）](images/scrum-framework-cn.png)
 
-**图 7：Scrum 框架（中文版）**
+**图 6：Scrum 框架（中文版）**
 
-更完整的框架（对应上图）包含以下环节：
+更完整的框架（对应上图）包含以下环节（如图 7 所示）：
+
+![Scrum Framework In Detail](images/slide-10-11.jpg)
+
+**图 7：Scrum 框架详图**
 
 - **Product Owner（产品所有者）** 收集来自高层、团队、干系人、客户、用户的输入，维护并排序产品 Backlog；
 - **Sprint Planning Meeting（迭代计划会议）** 从产品 Backlog 选取条目，形成 Sprint Backlog；

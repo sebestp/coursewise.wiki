@@ -125,6 +125,8 @@ POST /api/agent/chat
 
 ## 六、接入方式
 
+**接入页地址**：https://near-literacy-dts-forum.trycloudflare.com/merchant.html （购物体验入口：https://near-literacy-dts-forum.trycloudflare.com/）
+
 每阶段开发完成并通过自测后，到平台「**商家接入**」页面登记对应接口：
 
 1. 填写：小组编号、商城名称、商品 feed 地址、购物车地址、结算地址、API Key、商家智能体地址、能力标签（可选）
@@ -133,7 +135,7 @@ POST /api/agent/chat
 
 ![商家接入页面（填写接口地址并测试连接）](images/agent-plus-merchant.png)
 
-> 接入页地址随本需求一并发布，协议全文见 [[接入协议]]。
+> 协议全文见 [[接入协议]]。
 
 ## 七、验收标准
 
